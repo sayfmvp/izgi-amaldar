@@ -1,0 +1,11 @@
+{
+  "name": "Күнделікті ізгі амалдар трекері",
+  "short_name": "Ізгі амалдар",
+  "description": "30 күндік ізгі амалдар трекері және тасбих есептегіш",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "lang": "kk"
+}
